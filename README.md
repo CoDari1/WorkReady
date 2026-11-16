@@ -1,6 +1,16 @@
-# LedgerAI — Next.js + Tailwind CSS
+# WorkReady AI — Multi-Industry Responsible AI Learning Platform
 
-Original LedgerAI design, content, and interactions preserved. Includes all eight modules and the full question bank.
+Interactive microlearning platform built with Next.js and Tailwind CSS designed to teach responsible AI practices, prompt engineering, verification, privacy, and ethics across multiple industries:
+
+- 📊 **Accounting & Finance**: Prompting, reconciliation, audit controls, tax compliance, and SOX/AICPA guidance.
+- 🩺 **Healthcare & Clinical**: Ambient clinical scribes, HIPAA & PHI de-identification, and diagnostic support boundaries.
+- ⚖️ **Legal & Compliance**: Fake citation prevention, ABA Model Rules, attorney-client privilege, and contract extraction.
+- 💻 **Software & Technology**: Secure code generation, secret leakage prevention, OWASP LLM Top 10, and copyleft licensing.
+- 🎨 **Marketing & Creative**: Fact-checking product specs, copyrightability of AI output, FTC endorsement guidelines, and brand voice.
+- 👥 **HR & People Operations**: De-biasing job postings, EEOC algorithmic discrimination rules, and employee privacy.
+- 🎓 **Education & Teaching**: FERPA/COPPA compliance, Socratic tutoring prompt design, and AI detector limitations.
+
+## Getting Started
 
 Requires Node.js 20.9+.
 
@@ -11,4 +21,4 @@ npm run dev
 
 For production: `npm run build` then `npm start`.
 
-Next.js App Router mounts the browser lesson engine in `lib/ledger.js` from a client component. The original DOM rendering is preserved rather than rewritten into individual React components. Tailwind CSS v4 is configured through PostCSS; custom styles preserve the supplied design. No API keys or backend required. Progress is stored in localStorage.
+No API keys or backend required. Progress, XP, hearts, and streaks are persisted in `localStorage`.

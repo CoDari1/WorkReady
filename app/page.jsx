@@ -1,7 +1,7 @@
 "use client";
 import { useEffect } from "react";
-import { initializeLedger } from "../lib/ledger";
+import { initializeWorkReady } from "../lib/ledger";
 export default function Home() {
-  useEffect(() => initializeLedger(), []);
+  useEffect(() => initializeWorkReady(), []);
   return <div id="app" className="min-h-screen" />;
 }
